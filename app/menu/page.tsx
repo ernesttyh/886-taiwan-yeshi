@@ -47,7 +47,7 @@ export default function MenuPage() {
                 ) : (
                   <Link href="/find-us" className="btn btn-cream">Find us in T3</Link>
                 )}
-                <a href={site.menuPdf} className="btn btn-ghost" download>
+                <a href={site.menuPdf} className="btn btn-ghost" target="_blank" rel="noopener">
                   <IconDownload size={20} /> PDF menu
                 </a>
               </div>
